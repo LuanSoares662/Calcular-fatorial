@@ -1,3 +1,6 @@
+# Autor: Luan Soares 
+# Projeto: Tabuada
+
 tabuada = int(input("Informe a tabuada desejada: "))
 i = 1
 
